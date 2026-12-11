@@ -1,5 +1,5 @@
 # Ex-1_INSTALLING-AND-RUNNING-APPLICATIONS-ON-ANDROID-STUDIO
-even_term_ii_2025-26
+
 ## NAME: ATCHAYA.K
 ## Register number: 212223220011
 
@@ -82,7 +82,3 @@ If the AVD is created successfully, the environment is ready for Android applica
 ## Result
 Android Studio was installed successfully and the Android Virtual Device was configured for running Android applications.
 
----
-
-## Conclusion
-The Android development environment was successfully set up using Android Studio, SDK, and AVD tools.
